@@ -1,0 +1,1694 @@
+[
+  {
+    "id": "4-BTCUSDT-combined-36092cf7b17d57",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 96,
+        "batch": 128,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 6,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 100,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "match": 96,
+        "insight": "0.6",
+        "experiment": "2-96",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 68,
+        "PROPHET": 120,
+        "memory_plan": {
+          "batch": 128,
+          "estimate_MiB": 597.46
+        }
+      },
+      "device": "cuda",
+      "stage": 4,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "9cb9c7c1afc2f3dcf56fdb9841f1153ab8acbf9231525fabb3ca96505fb88e54"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.5014475969889982,
+        "balanced": 0.4040916082307137,
+        "accepted": [
+          0,
+          2392,
+          2
+        ],
+        "loss": 0.9960574365487412,
+        "trades": 2,
+        "net": 0.006654333831352055
+      },
+      "ORACLE": {
+        "accuracy": 0.4926462072958888,
+        "balanced": 0.3928485971243798,
+        "accepted": [
+          0,
+          560,
+          0
+        ],
+        "loss": 1.0353666120676122,
+        "trades": 0,
+        "net": 0.0
+      },
+      "PROPHET": {
+        "accuracy": 0.502489866821077,
+        "balanced": 0.42245200099517505,
+        "accepted": [
+          0,
+          903,
+          1
+        ],
+        "loss": 1.0249243804348798,
+        "trades": 1,
+        "net": -0.004184140623509802
+      },
+      "MIDAS": {
+        "accuracy": 0.5028372900984366,
+        "balanced": 0.4283560228479004,
+        "accepted": [
+          0,
+          1990,
+          113
+        ],
+        "loss": 1.001081206784853,
+        "trades": 39,
+        "net": -0.05324660433836692
+      },
+      "Average": {
+        "accuracy": 0.5038795599305154,
+        "balanced": 0.40934559271658494,
+        "accepted": [
+          0,
+          1951,
+          0
+        ],
+        "loss": 1.0074350154831055,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Weighted": {
+        "accuracy": 0.5039953676896352,
+        "balanced": 0.4094930201085944,
+        "accepted": [
+          0,
+          1956,
+          0
+        ],
+        "loss": 1.0073774487458507,
+        "trades": 0,
+        "net": 0.0
+      }
+    }
+  },
+  {
+    "id": "4-BTCUSDT-combined-27ff72fd27e2a4",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 64,
+        "batch": 128,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 6,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 100,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "match": 96,
+        "insight": "0.6",
+        "experiment": "2-64",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 68,
+        "PROPHET": 120,
+        "memory_plan": {
+          "batch": 128,
+          "estimate_MiB": 386.83
+        }
+      },
+      "device": "cuda",
+      "stage": 4,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "1cfa0006f30e8d4067f6471c1ddbd44d465e81f73625c669e7a7a2942b50405c"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.5014475969889982,
+        "balanced": 0.4040916082307137,
+        "accepted": [
+          0,
+          2392,
+          2
+        ],
+        "loss": 0.9960574365487412,
+        "trades": 2,
+        "net": 0.006654333831352055
+      },
+      "ORACLE": {
+        "accuracy": 0.4939200926462073,
+        "balanced": 0.39249811627069836,
+        "accepted": [
+          0,
+          575,
+          0
+        ],
+        "loss": 1.038279717828513,
+        "trades": 0,
+        "net": 0.0
+      },
+      "PROPHET": {
+        "accuracy": 0.5021424435437174,
+        "balanced": 0.42576671321495363,
+        "accepted": [
+          0,
+          1187,
+          2
+        ],
+        "loss": 1.0197153105305747,
+        "trades": 1,
+        "net": 7.438457965625034e-05
+      },
+      "MIDAS": {
+        "accuracy": 0.4984365952518819,
+        "balanced": 0.4264260808545894,
+        "accepted": [
+          0,
+          1971,
+          70
+        ],
+        "loss": 1.0027958099353182,
+        "trades": 31,
+        "net": 0.028554960417479736
+      },
+      "Average": {
+        "accuracy": 0.5022582513028373,
+        "balanced": 0.40795248749639845,
+        "accepted": [
+          0,
+          2008,
+          0
+        ],
+        "loss": 1.0049572381474288,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Weighted": {
+        "accuracy": 0.5019108280254777,
+        "balanced": 0.40764382864367804,
+        "accepted": [
+          0,
+          2010,
+          0
+        ],
+        "loss": 1.0048890520525617,
+        "trades": 0,
+        "net": 0.0
+      }
+    }
+  },
+  {
+    "id": "4-BTCUSDT-combined-255a397b6cb6bc",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 32,
+        "batch": 128,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 6,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 100,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "match": 96,
+        "insight": "0.6",
+        "experiment": "2-32",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 68,
+        "PROPHET": 120,
+        "memory_plan": {
+          "batch": 128,
+          "estimate_MiB": 208.21
+        }
+      },
+      "device": "cuda",
+      "stage": 4,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "afa47f94df0a48828cbce18c77a6cfcfe05cb926093e5b100be6749209f20dd8"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.5014475969889982,
+        "balanced": 0.4040916082307137,
+        "accepted": [
+          0,
+          2392,
+          2
+        ],
+        "loss": 0.9960574365487412,
+        "trades": 2,
+        "net": 0.006654333831352055
+      },
+      "ORACLE": {
+        "accuracy": 0.4947307469600463,
+        "balanced": 0.3909672483362316,
+        "accepted": [
+          0,
+          733,
+          0
+        ],
+        "loss": 1.0336275690722836,
+        "trades": 0,
+        "net": 0.0
+      },
+      "PROPHET": {
+        "accuracy": 0.497510133178923,
+        "balanced": 0.40325568117148586,
+        "accepted": [
+          0,
+          959,
+          0
+        ],
+        "loss": 1.0256807808329924,
+        "trades": 0,
+        "net": 0.0
+      },
+      "MIDAS": {
+        "accuracy": 0.5030689056166763,
+        "balanced": 0.42380916506818456,
+        "accepted": [
+          0,
+          2126,
+          86
+        ],
+        "loss": 0.9983347103553717,
+        "trades": 29,
+        "net": -0.02684531196313178
+      },
+      "Average": {
+        "accuracy": 0.49901563404748117,
+        "balanced": 0.3967655287874587,
+        "accepted": [
+          0,
+          1943,
+          0
+        ],
+        "loss": 1.0074318636039272,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Weighted": {
+        "accuracy": 0.49901563404748117,
+        "balanced": 0.39676328141867806,
+        "accepted": [
+          0,
+          1945,
+          0
+        ],
+        "loss": 1.0073475375689924,
+        "trades": 0,
+        "net": 0.0
+      }
+    }
+  },
+  {
+    "id": "4-BTCUSDT-combined-017fc5182d9373",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 8,
+        "batch": 128,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 6,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 100,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "match": 96,
+        "insight": "0.6",
+        "experiment": "2-8",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 68,
+        "PROPHET": 120,
+        "memory_plan": {
+          "batch": 128,
+          "estimate_MiB": 95.24
+        }
+      },
+      "device": "cuda",
+      "stage": 4,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "840627cba7d7d4bb0599bfb4179bd7676aad7d166a2bbe933b34f8881423fd1b"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.5014475969889982,
+        "balanced": 0.4040916082307137,
+        "accepted": [
+          0,
+          2392,
+          2
+        ],
+        "loss": 0.9960574365487412,
+        "trades": 2,
+        "net": 0.006654333831352055
+      },
+      "ORACLE": {
+        "accuracy": 0.49044585987261147,
+        "balanced": 0.39071026022820754,
+        "accepted": [
+          0,
+          747,
+          0
+        ],
+        "loss": 1.0361082377712116,
+        "trades": 0,
+        "net": 0.0
+      },
+      "PROPHET": {
+        "accuracy": 0.5020266357845976,
+        "balanced": 0.4005829093982396,
+        "accepted": [
+          0,
+          1116,
+          0
+        ],
+        "loss": 1.018123635689131,
+        "trades": 0,
+        "net": 0.0
+      },
+      "MIDAS": {
+        "accuracy": 0.5045744064852346,
+        "balanced": 0.4280662815718368,
+        "accepted": [
+          0,
+          2074,
+          86
+        ],
+        "loss": 1.0000364652267477,
+        "trades": 30,
+        "net": -0.060707648031437134
+      },
+      "Average": {
+        "accuracy": 0.5007527504342791,
+        "balanced": 0.39744518535060597,
+        "accepted": [
+          0,
+          2113,
+          0
+        ],
+        "loss": 1.005630756320137,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Weighted": {
+        "accuracy": 0.5009843659525188,
+        "balanced": 0.39773554539706363,
+        "accepted": [
+          0,
+          2113,
+          0
+        ],
+        "loss": 1.0055602643174384,
+        "trades": 0,
+        "net": 0.0
+      }
+    }
+  },
+  {
+    "id": "4-BTCUSDT-combined-821daa0787473c",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 8,
+        "batch": 128,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 6,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 200,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "insight": "0.6",
+        "experiment": "1-medium-combined",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 168,
+        "PROPHET": 244,
+        "memory_plan": {
+          "batch": 128,
+          "estimate_MiB": 160.58
+        }
+      },
+      "device": "cuda",
+      "stage": 4,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "840627cba7d7d4bb0599bfb4179bd7676aad7d166a2bbe933b34f8881423fd1b"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.5013317892298784,
+        "balanced": 0.4074800947670379,
+        "accepted": [
+          0,
+          2222,
+          48
+        ],
+        "loss": 0.9987839463568334,
+        "trades": 21,
+        "net": -0.10505347916620356
+      },
+      "ORACLE": {
+        "accuracy": 0.49832078749276204,
+        "balanced": 0.42015483475478055,
+        "accepted": [
+          0,
+          498,
+          50
+        ],
+        "loss": 1.0320100959192107,
+        "trades": 14,
+        "net": 0.036988866284630495
+      },
+      "PROPHET": {
+        "accuracy": 0.4984365952518819,
+        "balanced": 0.40108463299055686,
+        "accepted": [
+          0,
+          576,
+          0
+        ],
+        "loss": 1.033537701558966,
+        "trades": 0,
+        "net": 0.0
+      },
+      "MIDAS": {
+        "accuracy": 0.5036479444122757,
+        "balanced": 0.4221412724469685,
+        "accepted": [
+          0,
+          2178,
+          220
+        ],
+        "loss": 0.9971849454256041,
+        "trades": 73,
+        "net": -0.02892970164543518
+      },
+      "Average": {
+        "accuracy": 0.5022582513028373,
+        "balanced": 0.4054530684263486,
+        "accepted": [
+          0,
+          2030,
+          75
+        ],
+        "loss": 1.0071313096499368,
+        "trades": 25,
+        "net": 0.03735324418690911
+      },
+      "Weighted": {
+        "accuracy": 0.5020266357845976,
+        "balanced": 0.40528958959685707,
+        "accepted": [
+          0,
+          2030,
+          75
+        ],
+        "loss": 1.007085525883221,
+        "trades": 25,
+        "net": 0.03735324418690911
+      }
+    }
+  },
+  {
+    "id": "4-BTCUSDT-technical-71a483c2f3e475",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 8,
+        "batch": 128,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 6,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 200,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "technical",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "insight": "0.6",
+        "experiment": "1-medium-technical",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 168,
+        "PROPHET": 244,
+        "memory_plan": {
+          "batch": 128,
+          "estimate_MiB": 146.27
+        }
+      },
+      "device": "cuda",
+      "stage": 4,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "a949b28cc345f3ba89a8d72eb65449d3f5ade65796b31754a582010e6001b55c"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.502489866821077,
+        "balanced": 0.4093687228697398,
+        "accepted": [
+          1,
+          2333,
+          79
+        ],
+        "loss": 0.9984830721901287,
+        "trades": 29,
+        "net": -0.08611885814355213
+      },
+      "ORACLE": {
+        "accuracy": 0.5034163288940359,
+        "balanced": 0.4085050726043004,
+        "accepted": [
+          0,
+          1781,
+          70
+        ],
+        "loss": 1.003158878824991,
+        "trades": 17,
+        "net": 0.005474458421193429
+      },
+      "PROPHET": {
+        "accuracy": 0.4992472495657209,
+        "balanced": 0.4098081556599065,
+        "accepted": [
+          0,
+          1859,
+          0
+        ],
+        "loss": 1.0137535462232912,
+        "trades": 0,
+        "net": 0.0
+      },
+      "MIDAS": {
+        "accuracy": 0.5050376375217139,
+        "balanced": 0.4208977436720766,
+        "accepted": [
+          0,
+          2336,
+          280
+        ],
+        "loss": 0.9989134324830939,
+        "trades": 80,
+        "net": -0.1745848394373235
+      },
+      "Average": {
+        "accuracy": 0.5050376375217139,
+        "balanced": 0.4089852882491378,
+        "accepted": [
+          0,
+          3025,
+          22
+        ],
+        "loss": 0.9962108645226506,
+        "trades": 8,
+        "net": 0.046596007929335714
+      },
+      "Weighted": {
+        "accuracy": 0.5052692530399536,
+        "balanced": 0.40921220768711236,
+        "accepted": [
+          0,
+          3025,
+          22
+        ],
+        "loss": 0.9961991413417444,
+        "trades": 8,
+        "net": 0.046596007929335714
+      }
+    }
+  },
+  {
+    "id": "0-BTCUSDT-combined-1c2fbb835437cd",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 32,
+        "batch": 64,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 1,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 6,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "atlas": [
+          "structure",
+          "zones",
+          "liquidity",
+          "trend",
+          "action",
+          "statistics",
+          "alignment"
+        ],
+        "tasks": {
+          "positive": 0.1,
+          "negative": 0.1,
+          "return": 0.1,
+          "magnitude": 0.1,
+          "volatility": 0.1,
+          "mae": 0.1,
+          "mfe": 0.1,
+          "q10": 0.05,
+          "q90": 0.05
+        },
+        "loss": "focal",
+        "directional": true,
+        "ensembles": true,
+        "position": "sinusoidal",
+        "cell": "gru",
+        "oracle_norm": true,
+        "tree_patience": 2,
+        "insight": "0.6",
+        "experiment": "0-integration",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 16,
+        "PROPHET": 16,
+        "atlas_key": "489313f405384c2cc5af904fdd8f35e4658391b03c01c7ee35b57bd05489e0f6",
+        "memory_plan": {
+          "batch": 64,
+          "estimate_MiB": 161.43
+        }
+      },
+      "device": "cuda",
+      "stage": 0,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "904eaf5843c64f00272ee85f7125060242c5435f7da1a513902eb0df15aacad0"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.498046875,
+        "balanced": 0.3316719316719317,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.054762928099795,
+        "trades": 0,
+        "net": 0.0
+      },
+      "ORACLE": {
+        "accuracy": 0.369140625,
+        "balanced": 0.32445932445932446,
+        "accepted": [
+          0,
+          47,
+          0
+        ],
+        "loss": 1.1239158273414822,
+        "trades": 0,
+        "net": 0.0
+      },
+      "PROPHET": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          475,
+          0
+        ],
+        "loss": 1.0753553463275254,
+        "trades": 0,
+        "net": 0.0
+      },
+      "MIDAS": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          267,
+          0
+        ],
+        "loss": 1.0540290620922468,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Average": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0521157734257343,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Weighted": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.052420875661397,
+        "trades": 0,
+        "net": 0.0
+      },
+      "TwoStage": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          512,
+          0
+        ],
+        "loss": 3.56535401827671,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Separate": {
+        "accuracy": 0.46875,
+        "balanced": 0.32246222246222245,
+        "accepted": [
+          35,
+          452,
+          6
+        ],
+        "loss": 2.1131043919252077,
+        "trades": 3,
+        "net": -0.010458020770498844
+      },
+      "Regularized": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          512,
+          0
+        ],
+        "loss": 1.0542697674610308,
+        "trades": 0,
+        "net": 0.0
+      },
+      "UnscaledStack": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0435938732750991,
+        "trades": 0,
+        "net": 0.0
+      },
+      "RegimeMix": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0518418953023607,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Selector": {
+        "accuracy": 0.474609375,
+        "balanced": 0.34272214272214274,
+        "accepted": [
+          0,
+          102,
+          0
+        ],
+        "loss": 1.0502294911337966,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Consensus": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0543437775231124,
+        "trades": 0,
+        "net": 0.0
+      }
+    }
+  },
+  {
+    "id": "0-BTCUSDT-combined-d029f0b571cd08",
+    "spec": {
+      "config": {
+        "version": "0.3",
+        "name": "awakening",
+        "assets": [
+          "BTCUSDT",
+          "XAUUSD"
+        ],
+        "start": "2024-01-01",
+        "trial": [
+          "2024-08-01",
+          "2024-09-01"
+        ],
+        "boundaries": [
+          "2025-01-01",
+          "2025-04-01",
+          "2025-07-01",
+          "2025-10-01",
+          "2026-01-01"
+        ],
+        "base": 15,
+        "frames": [
+          15,
+          60,
+          240
+        ],
+        "horizon": 4,
+        "delay": 1,
+        "seq": 8,
+        "batch": 64,
+        "seed": 42,
+        "width": 16,
+        "compare_width": 32,
+        "epochs": 1,
+        "patience": 2,
+        "lr": 0.001,
+        "weight_decay": 0.001,
+        "rounds": 6,
+        "depth": 3,
+        "tree_lr": 0.06,
+        "stack_C": 1.0,
+        "confidence": 0.55,
+        "costs_bps": {
+          "BTCUSDT": {
+            "fees": 20,
+            "spread": 1,
+            "slippage": 1,
+            "financing": 0.0
+          },
+          "XAUUSD": {
+            "fees": 0,
+            "spread": 3,
+            "slippage": 2
+          }
+        },
+        "asset": "BTCUSDT",
+        "mode": "combined",
+        "fold": 0,
+        "layers": 2,
+        "heads": 4,
+        "dropout": 0.12,
+        "optimizer": "AdamW",
+        "decay": 0.96,
+        "clip": 1.0,
+        "amp": true,
+        "daily_finance_bps": 0,
+        "objectives": [
+          "return",
+          "magnitude",
+          "volatility"
+        ],
+        "sizes": {
+          "baseline": [
+            60,
+            16,
+            16
+          ],
+          "small": [
+            100,
+            68,
+            120
+          ],
+          "medium": [
+            200,
+            168,
+            244
+          ],
+          "large": [
+            333,
+            380,
+            552
+          ],
+          "10M": [
+            333,
+            880,
+            784
+          ],
+          "20M": [
+            333,
+            1260,
+            1112
+          ]
+        },
+        "insight": "0.6",
+        "experiment": "0-check",
+        "implementation": "a490f85823b0a1202a5a1b9e4183d49f800c578a4f5d2dc8e1f51143e0c72bfc",
+        "ORACLE": 16,
+        "PROPHET": 16,
+        "memory_plan": {
+          "batch": 64,
+          "estimate_MiB": 53.97
+        }
+      },
+      "device": "cuda",
+      "stage": 0,
+      "history": null,
+      "half_life": 0.0,
+      "data": "8d8ae1d655329d05ed71c40199d8c0045d8f7033aa21a9fdee1517f6e818c511",
+      "schema": "840627cba7d7d4bb0599bfb4179bd7676aad7d166a2bbe933b34f8881423fd1b"
+    },
+    "results": {
+      "SCOUT": {
+        "accuracy": 0.470703125,
+        "balanced": 0.3171405171405171,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0730284039460887,
+        "trades": 0,
+        "net": 0.0
+      },
+      "ORACLE": {
+        "accuracy": 0.439453125,
+        "balanced": 0.35407745407745406,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0922853323461075,
+        "trades": 0,
+        "net": 0.0
+      },
+      "PROPHET": {
+        "accuracy": 0.421875,
+        "balanced": 0.3114102114102114,
+        "accepted": [
+          38,
+          223,
+          0
+        ],
+        "loss": 1.131875931179035,
+        "trades": 0,
+        "net": 0.0
+      },
+      "MIDAS": {
+        "accuracy": 0.505859375,
+        "balanced": 0.3333333333333333,
+        "accepted": [
+          0,
+          428,
+          0
+        ],
+        "loss": 1.1056361479329218,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Average": {
+        "accuracy": 0.453125,
+        "balanced": 0.3261027261027261,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.069074435994752,
+        "trades": 0,
+        "net": 0.0
+      },
+      "Weighted": {
+        "accuracy": 0.453125,
+        "balanced": 0.3261027261027261,
+        "accepted": [
+          0,
+          0,
+          0
+        ],
+        "loss": 1.0690727248303529,
+        "trades": 0,
+        "net": 0.0
+      }
+    }
+  }
+]

@@ -1,0 +1,2956 @@
+{
+  "samples": 512,
+  "start": "2025-03-26 14:45:00+00:00",
+  "end": "2025-03-31 22:30:00+00:00",
+  "always_wait": 0.505859375,
+  "majority": 0.505859375,
+  "days": [
+    "2025-03-26",
+    "2025-03-27",
+    "2025-03-28",
+    "2025-03-29",
+    "2025-03-30",
+    "2025-03-31"
+  ],
+  "models": {
+    "SCOUT": {
+      "metrics": {
+        "accuracy": 0.498046875,
+        "balanced_accuracy": 0.3316719316719317,
+        "log_loss": 1.054762928099795,
+        "ece_10": 0.09646492127850041,
+        "brier": 0.6365161599335056,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.5121457489878543,
+          "BUY": 0.14285714285714285
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 0.9768339768339769,
+          "BUY": 0.01818181818181818
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          4,
+          494,
+          14
+        ],
+        "accepted_counts": [
+          0,
+          0,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.23474560539205183,
+        "confusion": [
+          [
+            0,
+            136,
+            7
+          ],
+          [
+            1,
+            253,
+            5
+          ],
+          [
+            3,
+            105,
+            2
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6719787516600265,
+          0.03225806451612903
+        ],
+        "accuracy_interval": [
+          0.4364453645535884,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 1.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.498046875,
+        "balanced_accuracy": 0.3316719316719317,
+        "log_loss": 1.0734801257783682,
+        "ece_10": 0.1321883481024802,
+        "brier": 0.6496052484191681,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.5121457489878543,
+          "BUY": 0.14285714285714285
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 0.9768339768339769,
+          "BUY": 0.01818181818181818
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          259,
+          0.38170250822900703,
+          0.4555984555984556
+        ],
+        [
+          253,
+          0.4219328485142093,
+          0.541501976284585
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.37209302325581395,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "wait": 0,
+      "abstained": 512,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 18,
+          "selective_accuracy": 0.498046875
+        },
+        "0.4500": {
+          "coverage": 0.033203125,
+          "directional": 0,
+          "selective_accuracy": 0.5882352941176471
+        },
+        "0.5500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 6,
+        "net_return": -0.007873639034743696,
+        "max_drawdown": -0.013616094653779443,
+        "profit_factor": 0.39864919175367924,
+        "sharpe": -8.777973807534442,
+        "worst_trade_mae": -0.007113672380879142
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "ORACLE": {
+      "metrics": {
+        "accuracy": 0.369140625,
+        "balanced_accuracy": 0.32445932445932446,
+        "log_loss": 1.1239158273414822,
+        "ece_10": 0.07598625510127527,
+        "brier": 0.6797396074179022,
+        "precision": {
+          "SELL": 0.1527777777777778,
+          "WAIT": 0.5,
+          "BUY": 0.24390243902439024
+        },
+        "recall": {
+          "SELL": 0.07692307692307693,
+          "WAIT": 0.5328185328185329,
+          "BUY": 0.36363636363636365
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          72,
+          276,
+          164
+        ],
+        "accepted_counts": [
+          0,
+          47,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.30339474492744883,
+        "confusion": [
+          [
+            11,
+            89,
+            43
+          ],
+          [
+            40,
+            138,
+            81
+          ],
+          [
+            21,
+            49,
+            40
+          ]
+        ],
+        "f1": [
+          0.10232558139534884,
+          0.5158878504672897,
+          0.291970802919708
+        ],
+        "accuracy_interval": [
+          0.2945935655815724,
+          0.4375785265562535
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 0.908203125
+      },
+      "uncalibrated": {
+        "accuracy": 0.369140625,
+        "balanced_accuracy": 0.32445932445932446,
+        "log_loss": 1.0991461693254791,
+        "ece_10": 0.02448348138898034,
+        "brier": 0.6660988697678805,
+        "precision": {
+          "SELL": 0.1527777777777778,
+          "WAIT": 0.5,
+          "BUY": 0.24390243902439024
+        },
+        "recall": {
+          "SELL": 0.07692307692307693,
+          "WAIT": 0.5328185328185329,
+          "BUY": 0.36363636363636365
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          151,
+          0.3770834175273858,
+          0.31788079470198677
+        ],
+        [
+          280,
+          0.4405056296284337,
+          0.35714285714285715
+        ],
+        [
+          59,
+          0.5456460254922229,
+          0.4576271186440678
+        ],
+        [
+          20,
+          0.6422047323866966,
+          0.6
+        ],
+        [
+          2,
+          0.7067099412594129,
+          1.0
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.29411764705882354,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.30833333333333335,
+          "coverage": 0.075,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.4066265060240964,
+          "coverage": 0.1144578313253012,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.27906976744186046,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.091796875,
+      "wait": 47,
+      "abstained": 465,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 236,
+          "selective_accuracy": 0.369140625
+        },
+        "0.4500": {
+          "coverage": 0.34375,
+          "directional": 57,
+          "selective_accuracy": 0.38636363636363635
+        },
+        "0.5500": {
+          "coverage": 0.091796875,
+          "directional": 0,
+          "selective_accuracy": 0.5319148936170213
+        },
+        "0.6500": {
+          "coverage": 0.017578125,
+          "directional": 0,
+          "selective_accuracy": 0.6666666666666666
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 41,
+        "net_return": -0.09092677801022286,
+        "max_drawdown": -0.09666661580019753,
+        "profit_factor": 0.231869504187785,
+        "sharpe": -18.949130364937556,
+        "worst_trade_mae": -0.013199649983528194
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "PROPHET": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0753553463275254,
+        "ece_10": 0.11763658760940789,
+        "brier": 0.6461940734046621,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          475,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 0.072265625
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.037652348318216,
+        "ece_10": 0.0324463184887132,
+        "brier": 0.6241383238401437,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          17,
+          0.4745687063759875,
+          0.5882352941176471
+        ],
+        [
+          196,
+          0.5741173572941978,
+          0.5102040816326531
+        ],
+        [
+          279,
+          0.6472648860562151,
+          0.5089605734767025
+        ],
+        [
+          20,
+          0.7091847812530925,
+          0.35
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.9666666666666667,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.9728915662650602,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.4418604651162791,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.927734375,
+      "wait": 475,
+      "abstained": 37,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.994140625,
+          "directional": 0,
+          "selective_accuracy": 0.5029469548133595
+        },
+        "0.5500": {
+          "coverage": 0.927734375,
+          "directional": 0,
+          "selective_accuracy": 0.5073684210526316
+        },
+        "0.6500": {
+          "coverage": 0.30078125,
+          "directional": 0,
+          "selective_accuracy": 0.5194805194805194
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "MIDAS": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0540290620922468,
+        "ece_10": 0.06520511390760242,
+        "brier": 0.6345040360724452,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          267,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 0.478515625
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0435938732750991,
+        "ece_10": 0.05768581697629938,
+        "brier": 0.6282393767723691,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          118,
+          0.4786667589998834,
+          0.4915254237288136
+        ],
+        [
+          229,
+          0.5463504993760218,
+          0.4978165938864629
+        ],
+        [
+          152,
+          0.6479889254106957,
+          0.5460526315789473
+        ],
+        [
+          13,
+          0.7122396048572261,
+          0.3076923076923077
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.31666666666666665,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.6234939759036144,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.11627906976744186,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.521484375,
+      "wait": 267,
+      "abstained": 245,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.986328125,
+          "directional": 0,
+          "selective_accuracy": 0.5069306930693069
+        },
+        "0.5500": {
+          "coverage": 0.521484375,
+          "directional": 0,
+          "selective_accuracy": 0.50187265917603
+        },
+        "0.6500": {
+          "coverage": 0.17578125,
+          "directional": 0,
+          "selective_accuracy": 0.5222222222222223
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Average": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0521157734257343,
+        "ece_10": 0.09238668845391473,
+        "brier": 0.6344679094846559,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          0,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 1.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0521157734257343,
+        "ece_10": 0.09238668845391473,
+        "brier": 0.6344679094846559,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          162,
+          0.3851413266264552,
+          0.49382716049382713
+        ],
+        [
+          350,
+          0.4265860588517426,
+          0.5114285714285715
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "wait": 0,
+      "abstained": 512,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.072265625,
+          "directional": 0,
+          "selective_accuracy": 0.4594594594594595
+        },
+        "0.5500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Weighted": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.052420875661397,
+        "ece_10": 0.09303833728298433,
+        "brier": 0.6346788287086295,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          0,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 1.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.052420875661397,
+        "ece_10": 0.09303833728298433,
+        "brier": 0.6346788287086295,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          165,
+          0.38460238238302097,
+          0.49696969696969695
+        ],
+        [
+          347,
+          0.42623913031099003,
+          0.5100864553314121
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "wait": 0,
+      "abstained": 512,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.064453125,
+          "directional": 0,
+          "selective_accuracy": 0.48484848484848486
+        },
+        "0.5500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "TwoStage": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 3.56535401827671,
+        "ece_10": 0.48542376727954706,
+        "brier": 0.9737718921523795,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          512,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 0.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 3.56535401827671,
+        "ece_10": 0.48542376727954706,
+        "brier": 0.9737718921523795,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          1,
+          0.6845113121148013,
+          0.0
+        ],
+        [
+          1,
+          0.873873031072515,
+          1.0
+        ],
+        [
+          510,
+          0.9916202560119329,
+          0.5058823529411764
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 1.0,
+      "wait": 512,
+      "abstained": 0,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.5500": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.6500": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Separate": {
+      "metrics": {
+        "accuracy": 0.46875,
+        "balanced_accuracy": 0.32246222246222245,
+        "log_loss": 2.1131043919252077,
+        "ece_10": 0.3865210497046293,
+        "brier": 0.8702295444533813,
+        "precision": {
+          "SELL": 0.19047619047619047,
+          "WAIT": 0.4967462039045553,
+          "BUY": 0.3333333333333333
+        },
+        "recall": {
+          "SELL": 0.055944055944055944,
+          "WAIT": 0.8841698841698842,
+          "BUY": 0.02727272727272727
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          42,
+          461,
+          9
+        ],
+        "accepted_counts": [
+          35,
+          452,
+          6
+        ],
+        "directional_coverage": 0.080078125,
+        "both_sides_sign_accuracy": 0.6097560975609756,
+        "macro_f1": 0.2576725885549415,
+        "confusion": [
+          [
+            8,
+            133,
+            2
+          ],
+          [
+            26,
+            229,
+            4
+          ],
+          [
+            8,
+            99,
+            3
+          ]
+        ],
+        "f1": [
+          0.08648648648648649,
+          0.6361111111111111,
+          0.05042016806722689
+        ],
+        "accuracy_interval": [
+          0.4074243289548829,
+          0.5364363221016561
+        ],
+        "directional_accuracy": 0.6666666666666666,
+        "executable_signals": 6,
+        "abstention_rate": 0.037109375
+      },
+      "uncalibrated": {
+        "accuracy": 0.46875,
+        "balanced_accuracy": 0.32246222246222245,
+        "log_loss": 2.1131043919252077,
+        "ece_10": 0.3865210497046293,
+        "brier": 0.8702295444533813,
+        "precision": {
+          "SELL": 0.19047619047619047,
+          "WAIT": 0.4967462039045553,
+          "BUY": 0.3333333333333333
+        },
+        "recall": {
+          "SELL": 0.055944055944055944,
+          "WAIT": 0.8841698841698842,
+          "BUY": 0.02727272727272727
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          38,
+          0.5506912132640068,
+          0.39473684210526316
+        ],
+        [
+          45,
+          0.6512131145781854,
+          0.35555555555555557
+        ],
+        [
+          49,
+          0.7497857146855105,
+          0.3877551020408163
+        ],
+        [
+          111,
+          0.8597639979766575,
+          0.4864864864864865
+        ],
+        [
+          269,
+          0.949794116705281,
+          0.5055762081784386
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5294117647058824,
+          "coverage": 0.9411764705882353,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4,
+          "coverage": 0.95,
+          "trades": 2,
+          "net_return": -0.0033900865513375456
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.4939759036144578,
+          "coverage": 0.9668674698795181,
+          "trades": 1,
+          "net_return": -0.007091976633769814
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.4418604651162791,
+          "coverage": 0.9767441860465116,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.962890625,
+      "wait": 452,
+      "abstained": 19,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 51,
+          "selective_accuracy": 0.46875
+        },
+        "0.4500": {
+          "coverage": 1.0,
+          "directional": 51,
+          "selective_accuracy": 0.46875
+        },
+        "0.5500": {
+          "coverage": 0.962890625,
+          "directional": 41,
+          "selective_accuracy": 0.4726166328600406
+        },
+        "0.6500": {
+          "coverage": 0.880859375,
+          "directional": 25,
+          "selective_accuracy": 0.4811529933481153
+        }
+      },
+      "cost_stress": {
+        "gross": -0.0038895939029338633,
+        "double": -0.016997509037502967
+      },
+      "unfiltered": {
+        "trades": 4,
+        "net_return": -0.008992346758289749,
+        "max_drawdown": -0.011299198995610937,
+        "profit_factor": 0.0,
+        "sharpe": -7.79957263786506,
+        "worst_trade_mae": -0.009233414147714291
+      },
+      "simulation": {
+        "trades": 3,
+        "net_return": -0.010458020770498844,
+        "max_drawdown": -0.010458020770498844,
+        "profit_factor": 0.12049031228693981,
+        "sharpe": -7.79957263786506,
+        "worst_trade_mae": -0.009233414147714291,
+        "win_rate": 0.3333333333333333,
+        "holding_minutes": 60,
+        "turnover": 6,
+        "exposure": 0.023255813953488372,
+        "active_utc_days": 1,
+        "excluding_best_trade": -0.01187604328989289,
+        "excluding_best_day": 0.0,
+        "average_win": 0.0014350654184271745,
+        "average_loss": -0.005955107058771912
+      },
+      "ledger": [
+        {
+          "decision": "2025-03-29 10:00:00+00:00",
+          "entry": "2025-03-29 10:15:00+00:00",
+          "exit": "2025-03-29 11:15:00+00:00",
+          "side": 1,
+          "price": 83499.99,
+          "exit_price": 83091.51,
+          "gross": -0.0048919766337698345,
+          "net": -0.007091976633769835,
+          "equity": 0.9929080233662302,
+          "mae": -0.009233414147714291,
+          "drawdown": -0.00923341414771428,
+          "regime": "Sideways"
+        },
+        {
+          "decision": "2025-03-29 12:00:00+00:00",
+          "entry": "2025-03-29 12:15:00+00:00",
+          "exit": "2025-03-29 13:15:00+00:00",
+          "side": 1,
+          "price": 82350.65,
+          "exit_price": 82650.0,
+          "gross": 0.0036350654184271747,
+          "net": 0.0014350654184271745,
+          "equity": 0.994332911334242,
+          "mae": -0.0025743053029938616,
+          "drawdown": -0.009648025023706652,
+          "regime": "Bearish"
+        },
+        {
+          "decision": "2025-03-29 15:45:00+00:00",
+          "entry": "2025-03-29 16:00:00+00:00",
+          "exit": "2025-03-29 17:00:00+00:00",
+          "side": 1,
+          "price": 82414.22,
+          "exit_price": 82198.44,
+          "gross": -0.0026182374837739886,
+          "net": -0.004818237483773989,
+          "equity": 0.9895419792295012,
+          "mae": -0.004818237483773989,
+          "drawdown": -0.010458020770498844,
+          "regime": "Bearish"
+        }
+      ],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        0.9895419792295012,
+        0.9895419792295012,
+        0.9895419792295012
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        -0.010458020770498844,
+        0.0,
+        0.0
+      ]
+    },
+    "Regularized": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0542697674610308,
+        "ece_10": 0.09946693336859382,
+        "brier": 0.6363306100120343,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          512,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 0.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0542697674610308,
+        "ece_10": 0.09946693336859382,
+        "brier": 0.6363306100120343,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          224,
+          0.5892089130332456,
+          0.5
+        ],
+        [
+          288,
+          0.6178620602960868,
+          0.5104166666666666
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 1.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 1.0,
+      "wait": 512,
+      "abstained": 0,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.5500": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "UnscaledStack": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0435938732750991,
+        "ece_10": 0.05768581697629938,
+        "brier": 0.6282393767723691,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          0,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 1.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0435938732750991,
+        "ece_10": 0.05768581697629938,
+        "brier": 0.6282393767723691,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          35,
+          0.39393727377735344,
+          0.42857142857142855
+        ],
+        [
+          412,
+          0.4426296992754307,
+          0.5097087378640777
+        ],
+        [
+          65,
+          0.5125172465299983,
+          0.5230769230769231
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "wait": 0,
+      "abstained": 512,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.435546875,
+          "directional": 0,
+          "selective_accuracy": 0.5022421524663677
+        },
+        "0.5500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "RegimeMix": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0518418953023607,
+        "ece_10": 0.09185110922932851,
+        "brier": 0.6342730791788653,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          0,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 1.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0518418953023607,
+        "ece_10": 0.09185110922932851,
+        "brier": 0.6342730791788653,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          161,
+          0.3853264447543914,
+          0.4906832298136646
+        ],
+        [
+          351,
+          0.4271643147268569,
+          0.5128205128205128
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "wait": 0,
+      "abstained": 512,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.07421875,
+          "directional": 0,
+          "selective_accuracy": 0.4473684210526316
+        },
+        "0.5500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Selector": {
+      "metrics": {
+        "accuracy": 0.474609375,
+        "balanced_accuracy": 0.34272214272214274,
+        "log_loss": 1.0502294911337966,
+        "ece_10": 0.021299286512873356,
+        "brier": 0.6317882982471327,
+        "precision": {
+          "SELL": 0.1111111111111111,
+          "WAIT": 0.5102040816326531,
+          "BUY": 0.3018867924528302
+        },
+        "recall": {
+          "SELL": 0.013986013986013986,
+          "WAIT": 0.8687258687258688,
+          "BUY": 0.14545454545454545
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          18,
+          441,
+          53
+        ],
+        "accepted_counts": [
+          0,
+          102,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.2880069605863151,
+        "confusion": [
+          [
+            2,
+            125,
+            16
+          ],
+          [
+            13,
+            225,
+            21
+          ],
+          [
+            3,
+            91,
+            16
+          ]
+        ],
+        "f1": [
+          0.024844720496894408,
+          0.6428571428571429,
+          0.19631901840490798
+        ],
+        "accuracy_interval": [
+          0.37121644774414625,
+          0.5779935275080905
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 0.80078125
+      },
+      "uncalibrated": {
+        "accuracy": 0.474609375,
+        "balanced_accuracy": 0.34272214272214274,
+        "log_loss": 1.0502294911337966,
+        "ece_10": 0.021299286512873356,
+        "brier": 0.6317882982471327,
+        "precision": {
+          "SELL": 0.1111111111111111,
+          "WAIT": 0.5102040816326531,
+          "BUY": 0.3018867924528302
+        },
+        "recall": {
+          "SELL": 0.013986013986013986,
+          "WAIT": 0.8687258687258688,
+          "BUY": 0.14545454545454545
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          126,
+          0.3635647020936135,
+          0.3968253968253968
+        ],
+        [
+          130,
+          0.4600585616579392,
+          0.4153846153846154
+        ],
+        [
+          256,
+          0.5394266635044751,
+          0.54296875
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.30833333333333335,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.3072289156626506,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.37209302325581395,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.19921875,
+      "wait": 102,
+      "abstained": 410,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 71,
+          "selective_accuracy": 0.474609375
+        },
+        "0.4500": {
+          "coverage": 0.662109375,
+          "directional": 0,
+          "selective_accuracy": 0.5398230088495575
+        },
+        "0.5500": {
+          "coverage": 0.19921875,
+          "directional": 0,
+          "selective_accuracy": 0.5392156862745098
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 14,
+        "net_return": -0.03282403445138016,
+        "max_drawdown": -0.048489932782480705,
+        "profit_factor": 0.29239414140440023,
+        "sharpe": -7.173730177944337,
+        "worst_trade_mae": -0.013081019332161669
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    "Consensus": {
+      "metrics": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0543437775231124,
+        "ece_10": 0.0984152183458348,
+        "brier": 0.6360737370264702,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ],
+        "argmax_counts": [
+          0,
+          512,
+          0
+        ],
+        "accepted_counts": [
+          0,
+          0,
+          0
+        ],
+        "directional_coverage": 0.0,
+        "both_sides_sign_accuracy": null,
+        "macro_f1": 0.22395157803718113,
+        "confusion": [
+          [
+            0,
+            143,
+            0
+          ],
+          [
+            0,
+            259,
+            0
+          ],
+          [
+            0,
+            110,
+            0
+          ]
+        ],
+        "f1": [
+          0.0,
+          0.6718547341115434,
+          0.0
+        ],
+        "accuracy_interval": [
+          0.4511436322101657,
+          0.5616219303255283
+        ],
+        "directional_accuracy": null,
+        "executable_signals": 0,
+        "abstention_rate": 1.0
+      },
+      "uncalibrated": {
+        "accuracy": 0.505859375,
+        "balanced_accuracy": 0.3333333333333333,
+        "log_loss": 1.0543437775231124,
+        "ece_10": 0.0984152183458348,
+        "brier": 0.6360737370264702,
+        "precision": {
+          "SELL": 0.0,
+          "WAIT": 0.505859375,
+          "BUY": 0.0
+        },
+        "recall": {
+          "SELL": 0.0,
+          "WAIT": 1.0,
+          "BUY": 0.0
+        },
+        "counts": [
+          143,
+          259,
+          110
+        ]
+      },
+      "confidence_bins": [
+        [
+          196,
+          0.38372546414738284,
+          0.5153061224489796
+        ],
+        [
+          316,
+          0.4221557507406504,
+          0.5
+        ]
+      ],
+      "regimes": {
+        "Bullish": {
+          "samples": 17,
+          "accuracy": 0.5882352941176471,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Bearish": {
+          "samples": 120,
+          "accuracy": 0.4083333333333333,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "Sideways": {
+          "samples": 332,
+          "accuracy": 0.5421686746987951,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        },
+        "High volatility": {
+          "samples": 43,
+          "accuracy": 0.46511627906976744,
+          "coverage": 0.0,
+          "trades": 0,
+          "net_return": 0.0
+        }
+      },
+      "coverage": 0.0,
+      "wait": 0,
+      "abstained": 512,
+      "abstention": {
+        "0.0000": {
+          "coverage": 1.0,
+          "directional": 0,
+          "selective_accuracy": 0.505859375
+        },
+        "0.4500": {
+          "coverage": 0.025390625,
+          "directional": 0,
+          "selective_accuracy": 0.6153846153846154
+        },
+        "0.5500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        },
+        "0.6500": {
+          "coverage": 0.0,
+          "directional": 0,
+          "selective_accuracy": null
+        }
+      },
+      "cost_stress": {
+        "gross": 0.0,
+        "double": 0.0
+      },
+      "unfiltered": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0,
+        "win_rate": null,
+        "holding_minutes": null,
+        "turnover": 0,
+        "exposure": 0.0
+      },
+      "ledger": [],
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "drawdown": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "baselines": {
+    "Cash": {
+      "simulation": {
+        "trades": 0,
+        "net_return": 0.0,
+        "max_drawdown": 0.0,
+        "profit_factor": null,
+        "sharpe": null,
+        "worst_trade_mae": 0.0
+      },
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    "EMA 9/50": {
+      "simulation": {
+        "trades": 34,
+        "net_return": -0.07939616481680334,
+        "max_drawdown": -0.08281381389812859,
+        "profit_factor": 0.1932516660844801,
+        "sharpe": -20.540368904213317,
+        "worst_trade_mae": -0.012154926930048736
+      },
+      "equity": [
+        1.0,
+        0.9650769289760793,
+        0.9558739171775563,
+        0.9532299922544196,
+        0.9378711810125706,
+        0.9206038351831967
+      ]
+    },
+    "Buy and hold": {
+      "simulation": {
+        "trades": 1,
+        "net_return": -0.05176141958214264,
+        "max_drawdown": -0.0738968807949032,
+        "profit_factor": 0.0,
+        "sharpe": -7.799572637865061,
+        "worst_trade_mae": -0.06442166843334231
+      },
+      "equity": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        0.9482385804178574
+      ]
+    }
+  },
+  "regression": {
+    "return": {
+      "n": 512,
+      "mae_bp": 94.7689653640103,
+      "zero_mae_bp": 28.437454815168792
+    },
+    "magnitude": {
+      "n": 512,
+      "mae_bp": 106.8305373444752,
+      "zero_mae_bp": 28.437454815168792
+    },
+    "volatility": {
+      "n": 512,
+      "mae_bp": 48.82797083650006,
+      "zero_mae_bp": 17.880450077543387
+    }
+  },
+  "mean_disagreement": 0.05587274208664894,
+  "hardware": {
+    "torch": "2.14.1+cu132",
+    "xgboost": "3.0.4",
+    "device": "cuda",
+    "cuda_available": true,
+    "tf32": false,
+    "fp16": true,
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "cuda": "13.2",
+    "capability": [
+      8,
+      6
+    ],
+    "free_MiB": 7616,
+    "total_MiB": 7839
+  },
+  "constant_fit_features": [
+    "t240_consolidation",
+    "s_high_24h",
+    "s_surprise",
+    "s_abs_surprise",
+    "s_surprise_z",
+    "s_prior_event_rms15",
+    "s_stale_45d",
+    "s_CPI_last",
+    "s_CPI_change",
+    "s_CORE_CPI_last",
+    "s_CORE_CPI_change",
+    "s_PCE_age_days",
+    "s_PCE_last",
+    "s_PCE_change",
+    "s_DGS2_bp",
+    "s_DGS10_bp",
+    "s_until_min_missing",
+    "s_since_min_missing",
+    "s_high_24h_missing",
+    "s_density_7d_missing",
+    "s_surprise_missing",
+    "s_abs_surprise_missing",
+    "s_surprise_z_missing",
+    "s_prior_event_rms15_missing",
+    "s_stale_45d_missing",
+    "s_CPI_age_days_missing",
+    "s_CPI_last_missing",
+    "s_CPI_change_missing",
+    "s_CORE_CPI_age_days_missing",
+    "s_CORE_CPI_last_missing",
+    "s_CORE_CPI_change_missing",
+    "s_PCE_age_days_missing",
+    "s_PCE_last_missing",
+    "s_PCE_change_missing",
+    "s_FOMC_age_days_missing",
+    "s_FOMC_last_missing",
+    "s_FOMC_change_missing",
+    "s_policy_direction_missing",
+    "s_DGS2_bp_missing",
+    "s_DGS10_bp_missing",
+    "a_alignment_1440",
+    "a_alignment_available",
+    "a_structure_i_hh_missing",
+    "a_structure_i_lh_missing",
+    "a_structure_i_ll_missing",
+    "a_structure_i_hl_missing",
+    "a_structure_i_bos_missing",
+    "a_structure_i_choch_missing",
+    "a_structure_i_mss_missing",
+    "a_structure_i_trend_missing",
+    "a_structure_i_strength_missing",
+    "a_structure_i_invalidation_missing",
+    "a_structure_i_break_age_missing",
+    "a_structure_i_from_high_missing",
+    "a_structure_i_from_low_missing",
+    "a_structure_e_hh_missing",
+    "a_structure_e_lh_missing",
+    "a_structure_e_ll_missing",
+    "a_structure_e_hl_missing",
+    "a_structure_e_bos_missing",
+    "a_structure_e_choch_missing",
+    "a_structure_e_mss_missing",
+    "a_structure_e_trend_missing",
+    "a_structure_e_strength_missing",
+    "a_structure_e_invalidation_missing",
+    "a_structure_e_break_age_missing",
+    "a_structure_e_from_high_missing",
+    "a_structure_e_from_low_missing",
+    "a_structure_compression_missing",
+    "a_structure_expansion_missing",
+    "a_structure_acceleration_missing",
+    "a_structure_decelerating_missing",
+    "a_zones_high_level_missing",
+    "a_zones_high_width_missing",
+    "a_zones_high_distance_missing",
+    "a_zones_high_age_missing",
+    "a_zones_high_decay_missing",
+    "a_zones_high_touches_missing",
+    "a_zones_high_rejection_missing",
+    "a_zones_high_reversed_missing",
+    "a_zones_high_confirmed_missing",
+    "a_zones_high_retest_missing",
+    "a_zones_high_failed_missing",
+    "a_liquidity_high_equal_missing",
+    "a_liquidity_high_pool_missing",
+    "a_liquidity_high_sweep_missing",
+    "a_liquidity_high_wick_missing",
+    "a_liquidity_high_stop_run_missing",
+    "a_action_high_double_missing",
+    "a_action_high_shoulders_missing",
+    "a_zones_low_level_missing",
+    "a_zones_low_width_missing",
+    "a_zones_low_distance_missing",
+    "a_zones_low_age_missing",
+    "a_zones_low_decay_missing",
+    "a_zones_low_touches_missing",
+    "a_zones_low_rejection_missing",
+    "a_zones_low_reversed_missing",
+    "a_zones_low_confirmed_missing",
+    "a_zones_low_retest_missing",
+    "a_zones_low_failed_missing",
+    "a_liquidity_low_equal_missing",
+    "a_liquidity_low_pool_missing",
+    "a_liquidity_low_sweep_missing",
+    "a_liquidity_low_wick_missing",
+    "a_liquidity_low_stop_run_missing",
+    "a_action_low_double_missing",
+    "a_action_low_shoulders_missing",
+    "a_zones_day_high_missing",
+    "a_zones_day_low_missing",
+    "a_zones_week_high_missing",
+    "a_zones_week_low_missing",
+    "a_zones_session_high_missing",
+    "a_zones_session_low_missing",
+    "a_liquidity_bull_gap_missing",
+    "a_liquidity_bull_edge_missing",
+    "a_liquidity_bull_width_missing",
+    "a_liquidity_bull_remaining_missing",
+    "a_liquidity_bull_filled_missing",
+    "a_liquidity_bull_partial_missing",
+    "a_liquidity_bull_block_missing",
+    "a_liquidity_bull_mitigated_missing",
+    "a_liquidity_bull_invalid_missing",
+    "a_liquidity_bear_gap_missing",
+    "a_liquidity_bear_edge_missing",
+    "a_liquidity_bear_width_missing",
+    "a_liquidity_bear_remaining_missing",
+    "a_liquidity_bear_filled_missing",
+    "a_liquidity_bear_partial_missing",
+    "a_liquidity_bear_block_missing",
+    "a_liquidity_bear_mitigated_missing",
+    "a_liquidity_bear_invalid_missing",
+    "a_liquidity_displacement_missing",
+    "a_liquidity_position_missing",
+    "a_action_engulf_missing",
+    "a_action_inside_missing",
+    "a_action_outside_missing",
+    "a_action_pin_missing",
+    "a_action_rejection_missing",
+    "a_action_doji_missing",
+    "a_action_run_missing",
+    "a_action_ratio_missing",
+    "a_action_momentum_missing",
+    "a_action_exhaustion_missing",
+    "a_action_gap_missing",
+    "a_action_compressed_missing",
+    "a_action_release_missing",
+    "a_action_triangle_missing",
+    "a_action_channel_missing",
+    "a_trend_slope_missing",
+    "a_trend_quality_missing",
+    "a_trend_line_missing",
+    "a_trend_top_missing",
+    "a_trend_bottom_missing",
+    "a_trend_projection_missing",
+    "a_trend_strength_missing",
+    "a_trend_ema_slope_missing",
+    "a_trend_separation_missing",
+    "a_trend_alignment_missing",
+    "a_trend_persistence_missing",
+    "a_trend_reversal_missing",
+    "a_trend_rsi_div_missing",
+    "a_trend_macd_div_missing",
+    "a_trend_momentum_div_missing",
+    "a_statistics_autocorr_missing",
+    "a_statistics_skew_missing",
+    "a_statistics_kurt_missing",
+    "a_statistics_vol_missing",
+    "a_statistics_cluster_missing",
+    "a_statistics_percentile_missing",
+    "a_statistics_entropy_missing",
+    "a_statistics_hurst_missing",
+    "a_statistics_reversion_missing",
+    "a_statistics_vol_shift_missing",
+    "a_statistics_drawdown_missing",
+    "a_statistics_change_point_missing",
+    "a_statistics_transition_missing",
+    "a_statistics_volume_z_missing",
+    "a_alignment_15_missing",
+    "a_alignment_60_missing",
+    "a_alignment_240_missing",
+    "a_alignment_1440_missing",
+    "a_alignment_10080_missing",
+    "a_alignment_agreement_missing",
+    "a_alignment_disagreement_missing",
+    "a_alignment_available_missing"
+  ]
+}
